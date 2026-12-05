@@ -1,0 +1,123 @@
+@use "../../tokens";
+
+.weight-picker {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.weight-picker__label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #3A1D12;
+}
+
+.weight-picker__options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.weight-btn {
+    min-width: 109px;
+    height: 47px;
+    padding: 0 20px;
+    border-radius: 999px;
+    border: 1px solid #F7DF79;
+    background-color: rgba(255, 252, 230, 0.7);
+    color: tokens.$choko;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.weight-btn--active {
+    background-color: #FFE169;
+    border-color: #FFE169;
+    color: #FFFFFF;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.showcase-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 6px;
+}
+
+.qty-control {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 112px;
+    height: 46px;
+    padding: 0 14px;
+    border-radius: 23px;
+    background-color: #F4F2E8;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.qty-control--large {
+    width: 158px;
+    height: 60px;
+    padding: 0 20px;
+    border-radius: 25px;
+    background-color: #FFE169;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.qty-control__btn {
+    color: tokens.$choko;
+    font-size: 18px;
+    font-weight: 700;
+    user-select: none;
+}
+
+.qty-control__val {
+    font-size: 16px;
+    font-weight: 700;
+    color: tokens.$choko;
+}
+
+.btn-buy-now {
+    width: 385px;
+    max-width: 100%;
+    height: 60px;
+    border: none;
+    border-radius: 25px;
+    background-color: #FFE169;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn-buy-now:hover {
+    filter: brightness(0.97);
+    transform: translateY(-2px);
+}
+
+.product-showcase__divider {
+    border: none;
+    border-top: 1px solid rgba(255, 225, 105, 0.65);
+    margin: 6px 0;
+}
+
+.perks-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(160px, 240px));
+}
+
+.perks-grid__item {
+    font-size: 15px;
+    font-weight: 700;
+    color: tokens.$choko;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.16);
+}
+

@@ -1,0 +1,120 @@
+@use "../tokens";
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 905px 444px;
+    gap: 16px;
+    align-items: start;
+}
+
+.cart-table-card {
+    background-color: tokens.$whiteyellow;
+    border-radius: 28px;
+    padding: 24px 28px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+
+.cart-table__header {
+    display: grid;
+    grid-template-columns: 1fr 140px 110px 110px;
+    align-items: center;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(43, 11, 2, 0.12);
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 700;
+    color: #4A352A;
+}
+
+.cart-table__header span:not(:first-child) {
+    text-align: center;
+}
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 1fr 140px 110px 110px;
+    align-items: center;
+    padding: 22px 0;
+    border-bottom: 1px solid rgba(43, 11, 2, 0.1);
+    gap: 12px;
+}
+
+.cart-item__product {
+    display: flex;
+    align-items: center;
+}
+
+.cart-item__thumb {
+    border-radius: 18px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.cart-item__details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.cart-item__title {
+    font-size: 20px;
+    font-weight: 800;
+    font-style: italic;
+    color: tokens.$choko;
+}
+
+.cart-item__category {
+    font-size: 13px;
+    font-weight: 700;
+    color: #8F7568;
+}
+
+.cart-item__ingredient {
+    font-size: 13px;
+    font-weight: 700;
+    color: #6B4737;
+}
+
+.cart-item__price {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #B8A398;
+}
+
+.cart-item__total {
+    text-align: center;
+    font-size: 19px;
+    font-weight: 800;
+    color: tokens.$choko;
+}
+
+.cart-table__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    gap: 16px;
+}
+
+.cart-link-btn {
+    border: none;
+    background: transparent;
+    text-decoration: none;
+    font-size: 15px;
+    font-style: italic;
+    font-weight: 700;
+    color: #3A251B;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.cart-link-btn:hover {
+    opacity: 0.7;
+}
+

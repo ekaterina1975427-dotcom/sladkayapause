@@ -1,0 +1,23 @@
+@use "../tokens";
+
+.cart-page {
+    background-image: linear-gradient( 180deg, rgba(255, 252, 230, 0.72) 0%, rgba(222, 204, 174, 0.7) 14%, rgba(116, 86, 62, 0.7) 26%, rgba(236, 220, 192, 0.7) 40%, rgba(122, 92, 68, 0.7) 56%, rgba(235, 218, 190, 0.7) 73%, rgba(118, 88, 64, 0.7) 88%, rgba(214, 194, 164, 0.7) 100% );
+    padding: 36px 0 68px;
+}
+
+.cart-page__container {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+}
+
+.section-heading {
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 800;
+    font-style: italic;
+    color: tokens.$choko;
+    margin-bottom: 22px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.22);
+}
+

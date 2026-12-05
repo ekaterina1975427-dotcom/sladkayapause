@@ -1,0 +1,19 @@
+@use "../tokens";
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    color: tokens.$choko;
+    background-color: tokens.$choko;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 20px;
+}
+

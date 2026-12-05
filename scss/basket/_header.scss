@@ -1,0 +1,51 @@
+@use "../tokens";
+
+.header {
+    background-color: tokens.$choko;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 14px 0;
+}
+
+.header__container {
+    width: 100%;
+    max-width: 1440px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+@media (min-width: 1281px) {
+    .header .header__container {
+        padding-inline: 90px;
+    }
+}
+
+.logo {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 44px;
+}
+
+.nav__link {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-style: italic;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: opacity 0.2s ease;
+}
+
+.nav__link:hover, .nav__link--active {
+    opacity: 0.72;
+}
+

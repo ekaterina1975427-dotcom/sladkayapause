@@ -1,0 +1,30 @@
+@use "../tokens";
+
+.carousel {
+    position: relative;
+    padding-inline: 28px;
+}
+.carousel__button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(53,13,1,.65);
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    z-index: 2;
+    transition: background 300ms ease-out;
+}
+.carousel__button:hover {
+    background: tokens.$choko;
+}
+.carousel__button--prev {
+    left: 0;
+}
+.carousel__button--next {
+    right: 0;
+}

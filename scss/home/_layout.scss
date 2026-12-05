@@ -1,0 +1,348 @@
+@use "../tokens";
+
+@media (max-width: 1024px) {
+    .success-container {
+        grid-template-columns: 1fr;
+    }
+
+    .success-image-card {
+        max-width: 554px;
+        margin: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 24px 10px;
+    }
+
+    .hero__card {
+        min-height: 360px;
+        padding: 24px 16px;
+    }
+
+    .desserts__grid, .products-grid__container, .success-features-grid, .reviews__grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .product-card {
+        min-width: 0;
+        height: 320px;
+    }
+
+    .product-card__title {
+        font-size: clamp(26px, 8vw, 40px);
+    }
+
+    .product-card__btn {
+        max-width: 100%;
+    }
+
+    .success-section, .reviews-section {
+        padding: 36px 10px;
+    }
+
+    .recipe-header {
+        height: auto;
+        padding: 32px 10px;
+    }
+
+    .review-card__avatar-wrap {
+        width: 160px;
+        height: 160px;
+    }
+
+    .reviews__title {
+        font-size: 28px;
+    }
+}
+
+.logo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 24px;
+    font-style: normal;
+}
+
+.footer__logo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.footer__desc {
+    font-weight: 300;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1440px;
+    padding-inline: 32px;
+}
+
+.nav__link {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.header__container {
+    position: relative;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-toggle__button {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding-inline: 10px;
+    }
+
+    .header__container {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .menu-toggle__button {
+        display: block;
+        cursor: pointer;
+        font-size: 25px;
+        color: inherit;
+    }
+
+    .menu-toggle {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+        display: block;
+    }
+
+    .menu-toggle:focus-visible + label {
+        outline: 2px solid currentColor;
+    }
+
+    .header .nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 0;
+    }
+
+    .menu-toggle:checked ~ .nav {
+        display: flex;
+    }
+
+    .footer__top {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+.hero {
+    background-image: url("../images/home/hero-bg.png");
+    min-height: min(71vw, 1024px);
+}
+
+.hero__card {
+    background-color: rgba(255,243,223,.8);
+}
+
+.hero__title {
+    font-family: Inter, Arial, sans-serif;
+    font-weight: 900;
+    font-style: italic;
+    font-size: clamp(32px,4.45vw,64px);
+}
+
+.hero__subtitle {
+    font-size: 20px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.dessert-card__title {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 30px;
+    line-height: 36px;
+}
+
+.dessert-card__subtitle {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.pride-header__title {
+    font-size: 40px;
+}
+
+.product-card__title {
+    font-size: clamp(32px,4.45vw,64px);
+    font-weight: 900;
+}
+
+.product-card__btn {
+    font-family: "Average Sans", Arial, sans-serif;
+    font-size: 16px;
+}
+
+.recipe-header {
+    background: tokens.$whiteyellow url("../images/home/Frame23.png") center top / 100% auto no-repeat;
+}
+
+.reviews__title {
+    font-size: 40px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.review-card__name {
+    font-size: 32px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.review-card__text {
+    font-size: 20px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.reviews__grid {
+    animation-delay: 800ms;
+    animation-duration: 300ms;
+}
+
+.feature-card {
+    animation-delay: 800ms;
+    animation-duration: 300ms;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 660px;
+        background-position: center;
+    }
+
+    .hero__card {
+        min-height: 280px;
+    }
+
+    .hero__subtitle {
+        font-size: 14px;
+    }
+
+    .reviews__title {
+        font-size: 24px;
+    }
+
+    .review-card__name {
+        font-size: 24px;
+    }
+
+    .review-card__text {
+        font-size: 16px;
+    }
+
+    .dessert-card__title {
+        font-size: 24px;
+    }
+
+    .success-features-grid {
+        width: 100%;
+    }
+}
+
+.menu-toggle__button {
+    color: tokens.$whiteyellow;
+}
+/* Responsive container and footer */
+
+body {
+    width: 100%;
+    min-width: 0;
+}
+
+.container {
+    width: 100%;
+    min-width: 0;
+    padding-inline: clamp(12px, 2.5vw, 32px);
+}
+
+.footer__top {
+    gap: clamp(16px, 3vw, 32px);
+}
+
+.footer__brand, .footer__contacts {
+    min-width: 0;
+}
+
+
+/* Layout: header, hero and dessert categories */
+@media (min-width: 769px) {
+    .header .header__container {
+        padding-inline: clamp(32px, 6.4vw, 92px);
+    }
+    .hero {
+        min-height: min(64.5vw, 929px);
+        background-position: center;
+    }
+    .hero__card {
+        transform: translateY(-32px);
+        background-color: rgba(255, 243, 223, .55);
+    }
+    .hero__title {
+        font-family: Inter, Arial, sans-serif;
+        font-weight: 600;
+    }
+    .desserts {
+        padding-top: 60px;
+    }
+    .desserts .container {
+        padding-inline: 20px;
+    }
+    .desserts__grid {
+        gap: 12px;
+    }
+    .dessert-card__image-wrapper {
+        aspect-ratio: 445 / 520;
+        margin-bottom: 12px;
+    }
+    .dessert-card__subtitle {
+        font-weight: 600;
+    }
+}
+.hero__btn {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Layout: success, reviews and footer */
+@media (min-width: 1025px) {
+    .recipe-header__title { font-size: 40px; font-weight: 900; }
+    .success-section { padding-inline: 44px; }
+    .success-container { grid-template-columns: minmax(0, 554px) minmax(0, 676px); gap: 116px; }
+    .success-image-card { background-color: rgba(253,251,247,.55); }
+    .success-features-grid { gap: 24px 18px; }
+    .feature-card { min-height: 205px; background-color: rgba(255,255,255,.55); }
+    .feature-icon { font-size: 36px; }
+    .feature-title { font-family: "Playfair Display", Georgia, serif; font-size: 20px; font-style: normal; max-width: 190px; }
+    .feature-desc { font-family: "Playfair Display", Georgia, serif; font-style: normal; }
+    .reviews-section { padding-top: 114px; padding-bottom: 16px; }
+    .reviews__title { margin-bottom: 16px; }
+    .reviews__container { max-width: 1440px; }
+    .reviews__grid { gap: 24px; }
+    .footer { padding: 48px 20px 56px; }
+    .footer__top { display: grid; grid-template-columns: 41% 1fr auto; align-items: start; margin-bottom: 24px; }
+    .footer__socials { align-self: center; margin-right: 40px; }
+    .footer__contacts { gap: 20px; }
+}

@@ -1,0 +1,106 @@
+@use "../tokens";
+
+.recipe-header {
+    height: 200px;
+    background-color: #FAF4E8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.recipe-header__title {
+    font-size: 36px;
+    font-weight: 700;
+    color: tokens.$choko;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.success-section {
+    width: 100%;
+    background-image: url("../images/home/fon3.png");
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+}
+
+.success-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.success-image-card {
+    width: 554px;
+    height: 537px;
+    background-color: #FDFBF7;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-image-wrapper {
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.success-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.success-features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 676px;
+}
+
+.feature-card {
+    width: 326px;
+    height: 205px;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+}
+
+.feature-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.feature-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: tokens.$choko;
+    margin-bottom: 6px;
+    font-style: italic;
+}
+
+.feature-desc {
+    font-size: 13px;
+    color: #8C7A70;
+    font-style: italic;
+}
+

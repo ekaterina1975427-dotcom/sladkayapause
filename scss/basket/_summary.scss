@@ -1,0 +1,122 @@
+@use "../tokens";
+
+.summary-card {
+    background-color: tokens.$whiteyellow;
+    border-radius: 28px;
+    padding: 28px 24px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.summary-card__title {
+    font-size: 28px;
+    font-weight: 800;
+    color: tokens.$choko;
+}
+
+.summary-card__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: tokens.$choko;
+}
+
+.promo-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.promo-box__label {
+    font-size: 14px;
+    font-weight: 700;
+    color: tokens.$choko;
+}
+
+.promo-box__row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.promo-box__input {
+    flex: 1;
+    height: 45px;
+    padding: 0 16px;
+    border-radius: 22px;
+    border: 1px solid rgba(43, 11, 2, 0.14);
+    background-color: #F7F7F7;
+    font-size: 14px;
+    color: tokens.$choko;
+    outline: none;
+}
+
+.promo-box__btn {
+    width: 82px;
+    height: 45px;
+    border: none;
+    border-radius: 16px;
+    background-color: tokens.$choko;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.summary-card__final {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+}
+
+.summary-card__final-left {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.summary-card__discount-note {
+    font-size: 14px;
+    font-weight: 800;
+    color: tokens.$choko;
+}
+
+.summary-card__ps {
+    font-size: 12px;
+    font-weight: 700;
+    color: #5C473C;
+}
+
+.summary-card__total {
+    font-size: 34px;
+    font-weight: 800;
+    color: tokens.$choko;
+}
+
+.btn-checkout {
+    width: 375px;
+    max-width: 100%;
+    height: 62px;
+    margin: 6px auto 0;
+    border: none;
+    border-radius: 14px;
+    background-color: #CCA846;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn-checkout:hover {
+    filter: brightness(0.96);
+    transform: translateY(-2px);
+}
+

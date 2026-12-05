@@ -1,0 +1,39 @@
+@use "../tokens";
+
+img {
+    max-width: 100%;
+}
+
+button, input {
+    font: inherit;
+}
+
+button:focus-visible, a:focus-visible {
+    outline: 3px solid tokens.$whitechoko;
+    outline-offset: 3px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    padding-inline: clamp(10px, 2.5vw, 36px);
+}
+
+.header__container, .footer__top {
+    flex-wrap: wrap;
+}
+
+.nav {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.header a, .footer a {
+    transition: opacity 300ms ease-out, transform 300ms ease-out;
+}
+
+.header a:hover, .footer a:hover {
+    opacity: .75;
+    transform: translateY(-2px);
+}
+

@@ -1,0 +1,46 @@
+@use "../tokens";
+
+.header {
+    background-color: tokens.$choko;
+    padding: 0;
+}
+
+.header__container {
+    min-height: 80px;
+    padding-inline: 92px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.logo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav__link {
+    color: #D3C5BB;
+    text-decoration: none;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+}
+
+.nav__link:hover {
+    color: #ffffff;
+}
+

@@ -1,0 +1,222 @@
+@use "../tokens";
+
+@media (max-width: 768px) {
+    .header__container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav {
+        gap: 12px;
+    }
+
+    .nav__link {
+        font-size: 12px;
+    }
+
+    .footer__top {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer__contacts {
+        align-items: center;
+    }
+
+    .carousel {
+        padding-inline: 22px;
+    }
+
+    .carousel__button {
+        width: 34px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+.filling-card {
+    min-width: 0;
+}
+
+.filling-card__body {
+    flex: 1;
+}
+
+.catalog-group__title {
+    color: tokens.$whiteyellow;
+}
+
+@media (min-width: 1101px) {
+    .cards-grid--4 > :nth-child(even) {
+        margin-top: 24px;
+    }
+
+    .cards-grid--4 > :nth-child(odd) {
+        margin-bottom: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards-grid {
+        gap: 16px;
+    }
+
+    .filling-card {
+        border-radius: 24px;
+    }
+
+    .catalog-group__title {
+        font-size: 20px;
+    }
+}
+
+.logo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 24px;
+    font-style: normal;
+}
+
+.footer__logo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.footer__desc {
+    font-weight: 300;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1440px;
+    padding-inline: 32px;
+}
+
+.nav__link {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.header__container {
+    position: relative;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-toggle__button {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding-inline: 10px;
+    }
+
+    .header__container {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .menu-toggle__button {
+        display: block;
+        cursor: pointer;
+        font-size: 25px;
+        color: inherit;
+    }
+
+    .menu-toggle {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+        display: block;
+    }
+
+    .menu-toggle:focus-visible + label {
+        outline: 2px solid currentColor;
+    }
+
+    .header .nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 0;
+    }
+
+    .menu-toggle:checked ~ .nav {
+        display: flex;
+    }
+
+    .footer__top {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+.fillings-hero__title {
+    font-size: clamp(32px,4.45vw,64px);
+    font-weight: 600;
+}
+
+.fillings-hero__subtitle {
+    font-size: clamp(16px,2.22vw,32px);
+    font-weight: 600;
+}
+
+.catalog-group__title {
+    font-size: clamp(20px,2.5vw,36px);
+    font-weight: 400;
+}
+
+.filling-card__name {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.filling-card__desc {
+    font-size: 14px;
+    color: #FFFFFF;
+}
+
+.filling-card {
+    box-shadow: 8px 4px 4px rgba(0,0,0,.25);
+}
+
+@media (max-width: 768px) {
+    .page-wrapper {
+        border-radius: 80px 80px 0 0;
+    }
+
+    .cards-grid--4, .cards-grid--2 {
+        grid-template-columns: minmax(0,1fr);
+    }
+
+    .filling-card__name {
+        font-size: 20px;
+    }
+
+    .catalog__container {
+        gap: 24px;
+    }
+}
+
+.menu-toggle__button {
+    color: tokens.$choko;
+}
+/* Responsive container and footer */
+

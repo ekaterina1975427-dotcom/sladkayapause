@@ -1,0 +1,40 @@
+@use "../tokens";
+
+body {
+    width: 100%;
+    min-width: 0;
+}
+
+.container {
+    width: 100%;
+    min-width: 0;
+    padding-inline: clamp(12px, 2.5vw, 32px);
+}
+
+.footer__top {
+    gap: clamp(16px, 3vw, 32px);
+}
+
+.footer__brand, .footer__contacts {
+    min-width: 0;
+}
+
+/* Layout: desktop */
+@media (min-width: 1101px) {
+    .header__container { padding-inline: 90px; }
+    .fillings-hero__arch { padding-top: 12px; padding-bottom: 48px; }
+    .fillings-hero__title { margin-bottom: 40px; }
+    .catalog__container { gap: 44px; padding-inline: 32px; }
+    .catalog-group__title { margin-bottom: 42px; }
+    .carousel { padding-inline: 0; }
+    .catalog { padding-top: 40px; padding-bottom: 120px; }
+    .filling-card__image-wrap--wide { aspect-ratio: 675 / 414; }
+    .footer { padding: 48px 20px 30px; }
+    .footer__top { margin-bottom: 22px; }
+    .cards-grid--4 { gap: 16px; }
+    .filling-card { border: 4px solid tokens.$choko; }
+    .filling-card__body { padding: 10px 10px 14px; }
+    .page-wrapper {
+        background-image: linear-gradient(180deg, #fff9de 0%, #e0ceb2 8%, #82644c 17%, #ebdabe 28%, #7c5e47 40%, #ebdabe 53%, #7a5c45 66%, #e6d4b8 79%, #745640 91%, #baa288 100%);
+    }
+}

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,400;1,600;1,700;1,800;1,900&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,700&amp;family=Average+Sans&amp;display=swap" rel="stylesheet"/>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>
+            Корзина — Сладкая пауза
+        </title>
+        <link href="../css/css_basket.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <header class="header">
+            <div class="container header__container">
+                <a class="logo" href="SladkayaPause.html">
+                    СЛАДКАЯ ПАУЗА
+                </a>
+                <input aria-label="Открыть меню" class="menu-toggle" id="menu-toggle" type="checkbox"/>
+                <label aria-hidden="true" class="menu-toggle__button" for="menu-toggle">
+                    ☰
+                </label>
+                <nav class="nav">
+                    <a class="nav__link nav__link--active" href="Basket.html">
+                        ВАША КОРЗИНА
+                    </a>
+                    <a class="nav__link" href="About_us.html">
+                        О НАС
+                    </a>
+                    <a class="nav__link" href="Nachinku.html">
+                        НАЧИНКИ
+                    </a>
+                </nav>
+            </div>
+        </header>
+        <div class="cart-page">
+            <div class="container cart-page__container">
+                <section class="featured-product">
+                    <h1 class="section-heading">
+                        Добавить в вашу корзину?
+                    </h1>
+                    <div class="product-showcase">
+                        <div class="product-showcase__media">
+                            <img alt="a" class="product-showcase__img" src="../images/basket/a.png"/>
+                        </div>
+                        <div class="product-showcase__info">
+                            <h2 class="product-showcase__title">
+                                Торт Золотая
+                                <br/>
+                                симфония
+                            </h2>
+                            <div class="product-showcase__meta">
+                                <div aria-label="Рейтинг 5 из 5" class="product-showcase__stars">
+                                    <img alt="★" class="star-icon" src="../images/basket/Star.png"/>
+                                    <img alt="★" class="star-icon" src="../images/basket/Star.png"/>
+                                    <img alt="★" class="star-icon" src="../images/basket/Star.png"/>
+                                    <img alt="★" class="star-icon" src="../images/basket/Star.png"/>
+                                    <img alt="★" class="star-icon" src="../images/basket/Star.png"/>
+                                </div>
+                                <span class="product-showcase__reviews">
+                                    48 отзывов
+                                </span>
+                            </div>
+                            <div class="product-showcase__price">
+                                5 800₽
+                            </div>
+                            <p class="product-showcase__desc">
+                                Изысканное сочетание темного бельгийского шоколада, нежного орехового пралине и воздушного бисквита. Украшен сусальным золотом и фирменным шоколадным декором.
+                            </p>
+                            <div class="weight-picker">
+                                <span class="weight-picker__label">
+                                    ВЫБЕРИТЕ ВЕС
+                                </span>
+                                <div class="weight-picker__options">
+                                    <button class="weight-btn weight-btn--active" type="button">
+                                        1.5 кг
+                                    </button>
+                                    <button class="weight-btn" type="button">
+                                        2.5 кг
+                                    </button>
+                                    <button class="weight-btn" type="button">
+                                        4.0 кг
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="showcase-actions">
+                                <div aria-label="Количество торта" class="qty-control qty-control--large">
+                                    <span class="qty-control__btn">
+                                        −
+                                    </span>
+                                    <span class="qty-control__val">
+                                        1
+                                    </span>
+                                    <span class="qty-control__btn">
+                                        +
+                                    </span>
+                                </div>
+                                <button class="btn-buy-now" type="button">
+                                    Купить сейчас
+                                </button>
+                            </div>
+                            <hr class="product-showcase__divider"/>
+                            <div class="perks-grid">
+                                <div class="perks-grid__item">
+                                    Без консервантов
+                                </div>
+                                <div class="perks-grid__item">
+                                    Изготовление 24ч
+                                </div>
+                                <div class="perks-grid__item">
+                                    Хранить 72ч
+                                </div>
+                                <div class="perks-grid__item">
+                                    Premium качество
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="cart-section">
+                    <h2 class="section-heading">
+                        Ваша корзина
+                    </h2>
+                    <div class="cart-layout">
+                        <div class="cart-table-card">
+                            <div class="cart-table__header">
+                                <span>
+                                    выбранные позиции
+                                </span>
+                                <span>
+                                    количество
+                                </span>
+                                <span>
+                                    цена
+                                </span>
+                                <span>
+                                    всего
+                                </span>
+                            </div>
+                            <div class="cart-items">
+                                <div class="cart-item">
+                                    <div class="cart-item__product">
+                                        <img alt="Шоколадный шок" class="cart-item__thumb" src="../images/basket/Choko-shok.png"/>
+                                        <div class="cart-item__details">
+                                            <h3 class="cart-item__title">
+                                                Шоколадный шок
+                                            </h3>
+                                            <p class="cart-item__category">
+                                                Мороженое
+                                            </p>
+                                            <p class="cart-item__ingredient">
+                                                Основной ингридиент : темный шоколад
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="qty-control">
+                                        <span class="qty-control__btn">
+                                            −
+                                        </span>
+                                        <span class="qty-control__val">
+                                            1
+                                        </span>
+                                        <span class="qty-control__btn">
+                                            +
+                                        </span>
+                                    </div>
+                                    <div class="cart-item__price">
+                                        $48.00
+                                    </div>
+                                    <div class="cart-item__total">
+                                        $48.00
+                                    </div>
+                                </div>
+                                <div class="cart-item">
+                                    <div class="cart-item__product">
+                                        <img alt="Фреш киви" class="cart-item__thumb" src="../images/basket/Fresh-kiwi.png"/>
+                                        <div class="cart-item__details">
+                                            <h3 class="cart-item__title">
+                                                Фреш киви
+                                            </h3>
+                                            <p class="cart-item__category">
+                                                Капкейки
+                                            </p>
+                                            <p class="cart-item__ingredient">
+                                                Основной ингридиент : порезанный киви
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="qty-control">
+                                        <span class="qty-control__btn">
+                                            −
+                                        </span>
+                                        <span class="qty-control__val">
+                                            1
+                                        </span>
+                                        <span class="qty-control__btn">
+                                            +
+                                        </span>
+                                    </div>
+                                    <div class="cart-item__price">
+                                        $48.00
+                                    </div>
+                                    <div class="cart-item__total">
+                                        $48.00
+                                    </div>
+                                </div>
+                                <div class="cart-item">
+                                    <div class="cart-item__product">
+                                        <img alt="Клубничное чудо" class="cart-item__thumb" src="../images/basket/Strawberry.png"/>
+                                        <div class="cart-item__details">
+                                            <h3 class="cart-item__title">
+                                                Клубничное чудо
+                                            </h3>
+                                            <p class="cart-item__category">
+                                                Клубничный торт
+                                            </p>
+                                            <p class="cart-item__ingredient">
+                                                Основной ингридиент : клубника, сливки
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="qty-control">
+                                        <span class="qty-control__btn">
+                                            −
+                                        </span>
+                                        <span class="qty-control__val">
+                                            1
+                                        </span>
+                                        <span class="qty-control__btn">
+                                            +
+                                        </span>
+                                    </div>
+                                    <div class="cart-item__price">
+                                        $48.00
+                                    </div>
+                                    <div class="cart-item__total">
+                                        $48.00
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="cart-table__footer">
+                                <a class="cart-link-btn" href="Nachinku.html">
+                                    Продолжить покупки
+                                </a>
+                                <button class="cart-link-btn" type="button">
+                                    Удалить все позиции
+                                </button>
+                            </div>
+                        </div>
+                        <aside class="summary-card">
+                            <h3 class="summary-card__title">
+                                Итого
+                            </h3>
+                            <div class="summary-card__row">
+                                <span>
+                                    Предварительная цена
+                                </span>
+                                <strong>
+                                    $136.00
+                                </strong>
+                            </div>
+                            <div class="summary-card__row">
+                                <span>
+                                    Скидка
+                                </span>
+                                <strong>
+                                    $6.00
+                                </strong>
+                            </div>
+                            <div class="promo-box">
+                                <label class="promo-box__label" for="promoInput">
+                                    промокод
+                                </label>
+                                <div class="promo-box__row">
+                                    <input class="promo-box__input" id="promoInput" placeholder="SweetLove2026" type="text"/>
+                                    <button class="promo-box__btn" type="button">
+                                        Ввести
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="summary-card__final">
+                                <div class="summary-card__final-left">
+                                    <span class="summary-card__discount-note">
+                                        Скидка
+                                    </span>
+                                    <span class="summary-card__ps">
+                                        PS хороших покупок!
+                                    </span>
+                                </div>
+                                <div class="summary-card__total">
+                                    $130.00
+                                </div>
+                            </div>
+                            <button class="btn-checkout" type="button">
+                                Оформить
+                            </button>
+                        </aside>
+                    </div>
+                </section>
+                <section class="addons-section">
+                    <h2 class="section-heading">
+                        Хотим добавок?
+                    </h2>
+                    <div class="addons-grid">
+                        <article class="addon-card">
+                            <div class="addon-card__img-wrap">
+                                <img alt="Молочный шоколад (крошка)" class="addon-card__img" src="../images/basket/choko.png"/>
+                            </div>
+                            <h3 class="addon-card__title">
+                                Молочный шоколад (крошка)
+                            </h3>
+                            <p class="addon-card__price">
+                                $5.00
+                            </p>
+                        </article>
+                        <article class="addon-card">
+                            <div class="addon-card__img-wrap">
+                                <img alt="Мёд" class="addon-card__img" src="../images/basket/honey.png"/>
+                            </div>
+                            <h3 class="addon-card__title">
+                                Мёд
+                            </h3>
+                            <p class="addon-card__price">
+                                $5.00
+                            </p>
+                        </article>
+                        <article class="addon-card">
+                            <div class="addon-card__img-wrap">
+                                <img alt="Бананы" class="addon-card__img" src="../images/basket/banana.png"/>
+                            </div>
+                            <h3 class="addon-card__title">
+                                Бананы
+                            </h3>
+                            <p class="addon-card__price">
+                                $5.00
+                            </p>
+                        </article>
+                        <article class="addon-card">
+                            <div class="addon-card__img-wrap">
+                                <img alt="Клубника" class="addon-card__img" src="../images/basket/strawberries.png"/>
+                            </div>
+                            <h3 class="addon-card__title">
+                                Клубника
+                            </h3>
+                            <p class="addon-card__price">
+                                $5.00
+                            </p>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <footer class="footer">
+            <div class="container footer__container">
+                <div class="footer__top">
+                    <div class="footer__brand">
+                        <a class="footer__logo" href="SladkayaPause.html">
+                            СЛАДКАЯ ПАУЗА
+                        </a>
+                        <p class="footer__desc">
+                            Домашние десерты из натуральных ингредиентов с доставкой к вашему столу.
+                        </p>
+                    </div>
+                    <div class="footer__contacts">
+                        <a class="footer__contact-item" href="tel:+79991234567">
+                            <img alt="" class="footer__contact-icon" src="../images/basket/phone.png"/>
+                            <span>
+                                +7 (999) 123-45-67
+                            </span>
+                        </a>
+                        <div class="footer__contact-item">
+                            <img alt="" class="footer__contact-icon" src="../images/basket/time.png"/>
+                            <span>
+                                Ежедневно: 9:00–21:00
+                            </span>
+                        </div>
+                    </div>
+                    <div aria-label="Социальные сети" class="footer__socials">
+                        <a aria-label="Instagram" class="footer__social-link" href="404.html">
+                            <img alt="Instagram" class="footer__social-icon" src="../images/basket/Icon_inst.png"/>
+                        </a>
+                        <a aria-label="Telegram" class="footer__social-link" href="404.html">
+                            <img alt="Telegram" class="footer__social-icon" src="../images/basket/icon_tg.png"/>
+                        </a>
+                        <a aria-label="WhatsApp" class="footer__social-link" href="404.html">
+                            <img alt="WhatsApp" class="footer__social-icon" src="../images/basket/icon_ws.png"/>
+                        </a>
+                    </div>
+                </div>
+                <p class="footer__copyright">
+                    Сладкая Пауза © 2026
+                </p>
+            </div>
+        </footer>
+</body>
+</html>

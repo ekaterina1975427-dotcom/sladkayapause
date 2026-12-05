@@ -1,0 +1,95 @@
+.gallery-carousel {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding: 12px 0;
+}
+.gallery-grid {
+    position: relative;
+    display: block;
+    height: clamp(240px, 38vw, 530px);
+    perspective: 1000px;
+    isolation: isolate;
+}
+.gallery-carousel .gallery-item {
+    position: absolute;
+    display: block;
+    left: 50%;
+    top: 50%;
+    width: clamp(155px, 30vw, 420px);
+    height: 94%;
+    aspect-ratio: auto;
+    border-radius: clamp(18px, 2.5vw, 35px);
+    background: #fff9dd;
+    animation: pastry-coverflow 24s linear infinite;
+    animation-delay: calc(var(--card-index) * -4s);
+    transition: none;
+}
+.gallery-carousel .gallery__img {
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+.gallery-carousel:hover .gallery-item {
+    animation-play-state: paused;
+}
+@keyframes pastry-coverflow {
+    0%, 100% {
+        transform: translate(-50%, -50%) scale(1);
+        z-index: 5;
+        opacity: 1;
+    }
+    16.6667% {
+        transform: translate(47%, -50%) rotateY(-32deg) scale(.88);
+        z-index: 4;
+        opacity: 1;
+    }
+    33.3333% {
+        transform: translate(132%, -50%) rotateY(-18deg) scale(.9);
+        z-index: 3;
+        opacity: 1;
+    }
+    49.9% {
+        transform: translate(225%, -50%) scale(.8);
+        z-index: 1;
+        opacity: 0;
+    }
+    50% {
+        transform: translate(-325%, -50%) scale(.8);
+        z-index: 1;
+        opacity: 0;
+    }
+    66.6667% {
+        transform: translate(-232%, -50%) rotateY(18deg) scale(.9);
+        z-index: 3;
+        opacity: 1;
+    }
+    83.3333% {
+        transform: translate(-147%, -50%) rotateY(32deg) scale(.88);
+        z-index: 4;
+        opacity: 1;
+    }
+}
+@media (max-width: 600px) {
+    .gallery-carousel .gallery-item {
+        width: 62%;
+    }
+    .gallery-grid {
+        height: 290px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .gallery-grid {
+        display: flex;
+        overflow-x: auto;
+        height: auto;
+        justify-content: flex-start;
+        perspective: none;
+    }
+    .gallery-carousel .gallery-item {
+        position: static;
+        flex: 0 0 65%;
+        height: 260px;
+        animation: none;
+        transform: none;
+    }
+}

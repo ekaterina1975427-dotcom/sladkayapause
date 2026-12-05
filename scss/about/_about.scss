@@ -1,0 +1,51 @@
+@use "../tokens";
+
+.about-section {
+    background: transparent;
+    padding: 70px 0 50px;
+}
+.about__container {
+    max-width: 1365px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    margin: 0 auto;
+}
+.section-title-italic {
+    font-size: 32px;
+    font-weight: 800;
+    font-style: italic;
+    color: tokens.$choko;
+    text-align: center;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.15);
+}
+.about__text-content {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    font-size: 18px;
+    line-height: 1.65;
+    font-style: italic;
+    color: tokens.$choko;
+    text-align: justify;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+.about__footer-text {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 15px;
+}
+.about__footer-text h3 {
+    font-size: 32px;
+    font-weight: 800;
+    font-style: italic;
+    color: tokens.$choko;
+}
+.about__footer-text p {
+    font-size: 20px;
+    font-style: italic;
+    color: #4A352A;
+}

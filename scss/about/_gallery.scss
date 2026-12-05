@@ -1,0 +1,62 @@
+@use "../tokens";
+
+.gallery-section {
+    background: transparent;
+    padding: 40px 0 60px;
+}
+.gallery__container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+.gallery-item {
+    border-radius: 35px;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+    background-color: tokens.$whiteyellow;
+    aspect-ratio: 338 / 543;
+    transition: transform 0.2s ease;
+}
+.gallery-item:hover {
+    transform: translateY(-6px);
+}
+.gallery__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.gallery-action-wrap {
+    display: flex;
+    justify-content: center;
+}
+.btn-more-purchases {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 382px;
+    max-width: 100%;
+    height: 63px;
+    border-radius: 25px;
+    background-color: #FFE169;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
+    font-style: italic;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+.btn-more-purchases:hover {
+    filter: brightness(0.96);
+    transform: translateY(-2px);
+}

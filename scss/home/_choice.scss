@@ -1,0 +1,67 @@
+@use "../tokens";
+
+.desserts {
+    background-image: url("../images/home/Container.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    padding: 60px 0 40px 0;
+}
+
+.desserts__title {
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 32px;
+    font-weight: 700;
+    font-style: italic;
+    margin-bottom: 40px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.desserts__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.dessert-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.dessert-card__image-wrapper {
+    width: 100%;
+    aspect-ratio: 445 / 380;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.dessert-card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.dessert-card:hover .dessert-card__image {
+    transform: scale(1.04);
+}
+
+.dessert-card__title {
+    font-size: 24px;
+    font-weight: 700;
+    font-style: italic;
+    color: tokens.$choko;
+    margin-bottom: 6px;
+}
+
+.dessert-card__subtitle {
+    font-size: 14px;
+    font-style: italic;
+    color: #7A685D;
+    line-height: 1.3;
+}
+

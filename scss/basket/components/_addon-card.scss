@@ -1,0 +1,51 @@
+@use "../../tokens";
+
+.addons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.addon-card {
+    background-color: tokens.$whiteyellow;
+    border-radius: 26px;
+    padding: 16px 16px 20px;
+    text-align: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.2s ease;
+}
+
+.addon-card:hover {
+    transform: translateY(-4px);
+}
+
+.addon-card__img-wrap {
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+}
+
+.addon-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.addon-card__title {
+    font-size: 15px;
+    font-weight: 800;
+    color: tokens.$choko;
+}
+
+.addon-card__price {
+    font-size: 14px;
+    font-weight: 700;
+    color: #E5C158;
+}
+

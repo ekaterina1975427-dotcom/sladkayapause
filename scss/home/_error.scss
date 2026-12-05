@@ -1,0 +1,41 @@
+@use "../tokens";
+
+.error-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.error-main {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: 60px 20px;
+    background: tokens.$whiteyellow;
+    text-align: center;
+}
+
+.error-main__content {
+    max-width: 650px;
+}
+
+.error-main__title {
+    font-size: clamp(100px, 18vw, 240px);
+    line-height: 1;
+    color: tokens.$choko;
+}
+
+.error-main__link {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 14px 24px;
+    background: tokens.$choko;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.error-main p {
+    margin-top: 16px;
+}
+
